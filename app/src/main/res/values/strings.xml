@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SA Radio</string>
+    <string name="previous_station">Previous station</string>
+    <string name="next_station">Next station</string>
+</resources>
